@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\obj\Debug\net8.0\Hallo nama saya.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\obj\Debug\net8.0\Hallo nama saya.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\obj\Debug\net8.0\Hallo nama saya.AssemblyInfo.cs
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\obj\Debug\net8.0\Hallo nama saya.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\bin\Debug\net8.0\Hallo nama saya.exe
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\bin\Debug\net8.0\Hallo nama saya.deps.json
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\bin\Debug\net8.0\Hallo nama saya.runtimeconfig.json
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\bin\Debug\net8.0\Hallo nama saya.dll
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\bin\Debug\net8.0\Hallo nama saya.pdb
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\obj\Debug\net8.0\Hallo nama saya.dll
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\obj\Debug\net8.0\refint\Hallo nama saya.dll
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\obj\Debug\net8.0\Hallo nama saya.pdb
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\obj\Debug\net8.0\Hallo nama saya.genruntimeconfig.cache
+C:\Users\User\source\repos\Hallo nama saya\Hallo nama saya\obj\Debug\net8.0\ref\Hallo nama saya.dll
